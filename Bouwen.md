@@ -1,0 +1,1 @@
+Zoals ik al had benoemd bij de fase analyseren ben ik begonnen met de code van Justus. Deze heb ik daarna bijgewerkt naar mijn eigen huisstijl voor de opdrachtgever.
